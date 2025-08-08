@@ -1,16 +1,441 @@
 ---
-
+import Layout from '../layouts/Layout.astro';
 ---
 
-<html lang="en">
-	<head>
-		<meta charset="utf-8" />
-		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-		<meta name="viewport" content="width=device-width" />
-		<meta name="generator" content={Astro.generator} />
-		<title>Astro</title>
-	</head>
-	<body>
-		<h1>Astro</h1>
-	</body>
-</html>
+<Layout title="KI-Automatisierung Agentur | n8n & No-Code für DACH">
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="container">
+      <div class="hero-content">
+        <h1>KI-Automatisierungen, die Umsatz und Zeit sparen – mit n8n & No-Code.</h1>
+        <p class="hero-subtitle">Von Lead-Gewinnung bis HR-Screening bis Rechnungen: wir verbinden Tools, eliminieren Handarbeit und machen Ergebnisse messbar.</p>
+        <div class="hero-cta">
+          <a href="/kontakt" class="btn-primary">Kostenloses Erstgespräch</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Benefits Section -->
+  <section class="benefits">
+    <div class="container">
+      <div class="benefits-grid">
+        <div class="benefit-item">
+          <div class="benefit-icon">⚡</div>
+          <h3>MVP in 14 Tagen</h3>
+          <p>Schnelle Umsetzung mit direktem Mehrwert</p>
+        </div>
+        <div class="benefit-item">
+          <div class="benefit-icon">🔒</div>
+          <h3>DSGVO-konform</h3>
+          <p>Datenschutz und Compliance von Anfang an</p>
+        </div>
+        <div class="benefit-item">
+          <div class="benefit-icon">🛠️</div>
+          <h3>Stabil & wartbar</h3>
+          <p>Robuste Lösungen, die langfristig funktionieren</p>
+        </div>
+        <div class="benefit-item">
+          <div class="benefit-icon">📊</div>
+          <h3>Messbare KPIs</h3>
+          <p>Transparente Erfolgsmessung und ROI</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Use Cases Teaser -->
+  <section class="use-cases-teaser">
+    <div class="container">
+      <h2>Automatisierungen, die sich rechnen</h2>
+      <div class="use-cases-grid">
+        <a href="/losungen#leadgen" class="use-case-card">
+          <h3>Leadgenerierung</h3>
+          <p>Automatische Leadqualifizierung und -anreicherung</p>
+          <span class="card-arrow">→</span>
+        </a>
+        <a href="/losungen#hr" class="use-case-card">
+          <h3>HR-Screening</h3>
+          <p>CV-Analyse und Kandidatenbewertung</p>
+          <span class="card-arrow">→</span>
+        </a>
+        <a href="/losungen#kundenservice" class="use-case-card">
+          <h3>Kundenservice</h3>
+          <p>Intelligente Ticket-Verteilung und Antworten</p>
+          <span class="card-arrow">→</span>
+        </a>
+        <a href="/losungen#rechnungen" class="use-case-card">
+          <h3>Rechnungen</h3>
+          <p>Automatische Rechnungsverarbeitung</p>
+          <span class="card-arrow">→</span>
+        </a>
+        <a href="/losungen#content" class="use-case-card">
+          <h3>Contenterstellung</h3>
+          <p>Content-Workflows von Briefing bis Publikation</p>
+          <span class="card-arrow">→</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Social Proof -->
+  <section class="social-proof">
+    <div class="container">
+      <div class="social-proof-content">
+        <div class="social-proof-text">
+          <p class="proof-label">Vertraut von Teams in DACH</p>
+          <div class="proof-stats">
+            <div class="stat">
+              <span class="stat-number">-60%</span>
+              <span class="stat-label">Bearbeitungszeit</span>
+            </div>
+            <div class="stat">
+              <span class="stat-number">+40%</span>
+              <span class="stat-label">Mehr Leads</span>
+            </div>
+          </div>
+        </div>
+        <div class="logo-strip">
+          <div class="logo-placeholder">Logo 1</div>
+          <div class="logo-placeholder">Logo 2</div>
+          <div class="logo-placeholder">Logo 3</div>
+          <div class="logo-placeholder">Logo 4</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Quick Case Study -->
+  <section class="quick-case">
+    <div class="container">
+      <div class="case-content">
+        <h2>Praxisbeispiel: HR-Automatisierung</h2>
+        <p>Ein mittelständisches Unternehmen automatisierte die Kandidatenvorauswahl komplett: Von der CV-Analyse über die Terminbuchung bis zur automatischen Absage. Das Ergebnis: 70% weniger manueller Aufwand bei gleichzeitig besserer Kandidatenqualität.</p>
+        <div class="case-kpi">
+          <strong>KPI: 70% weniger Zeitaufwand</strong>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ Section -->
+  <section class="faq-section">
+    <div class="container">
+      <h2>Häufige Fragen</h2>
+      <div class="faq-grid">
+        <div class="faq-item">
+          <h3>Wie schnell können Automatisierungen umgesetzt werden?</h3>
+          <p>Die meisten MVPs sind in 14 Tagen einsatzbereit. Komplexere Integrationen können 4-6 Wochen dauern.</p>
+        </div>
+        <div class="faq-item">
+          <h3>Welche Tools können verbunden werden?</h3>
+          <p>Nahezu alle gängigen Business-Tools: CRM-Systeme, E-Mail-Marketing, Buchhaltung, HR-Software und viele mehr.</p>
+        </div>
+        <div class="faq-item">
+          <h3>Ist mein Team danach selbstständig?</h3>
+          <p>Ja, nach der Implementierung schulen wir Ihr Team und übergeben vollständige Dokumentation.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Final CTA -->
+  <section class="final-cta">
+    <div class="container">
+      <div class="cta-content">
+        <h2>Bereit für mehr Effizienz?</h2>
+        <p>Lassen Sie uns besprechen, wie Automatisierung Ihr Unternehmen voranbringt.</p>
+        <div class="cta-buttons">
+          <a href="/kontakt" class="btn-primary">Termin buchen</a>
+          <a href="/losungen" class="btn-secondary">Use-Case prüfen lassen</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</Layout>
+
+<style>
+  .hero {
+    background: linear-gradient(135deg, var(--primary-700) 0%, var(--primary-800) 100%);
+    color: #fff;
+    padding: 4.5rem 0;
+    text-align: center;
+  }
+
+  .hero-content h1 {
+    font-size: 3rem;
+    font-weight: bold;
+    margin-bottom: 1.5rem;
+    line-height: 1.2;
+  }
+
+  .hero-subtitle {
+    font-size: 1.25rem;
+    margin-bottom: 2rem;
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+    opacity: 0.9;
+  }
+
+  .hero-cta {
+    margin-top: 2rem;
+  }
+
+  .benefits {
+    padding: 4rem 0;
+    background: #f8fafc;
+  }
+
+  .benefits-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+  }
+
+  .benefit-item {
+    text-align: center;
+    background: var(--color-surface);
+    padding: 2rem;
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-sm);
+  }
+
+  .benefit-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 3rem;
+    height: 3rem;
+    border-radius: 999px;
+    background: var(--primary-50);
+    color: var(--primary-700);
+    font-size: 1.25rem;
+    margin-bottom: 1rem;
+  }
+
+  .use-cases-teaser {
+    padding: 4rem 0;
+  }
+
+  .use-cases-teaser h2 {
+    text-align: center;
+    font-size: 2.5rem;
+    margin-bottom: 3rem;
+  }
+
+  .use-cases-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1.5rem;
+  }
+
+  .use-case-card {
+    background: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg);
+    padding: 2rem;
+    text-decoration: none;
+    color: inherit;
+    position: relative;
+    transition: transform 0.15s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+  }
+
+  .use-case-card:hover {
+    border-color: var(--primary-300);
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-md);
+  }
+
+  .use-case-card h3 {
+    font-size: 1.25rem;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+  }
+
+  .card-arrow {
+    position: absolute;
+    top: 1rem;
+    right: 1rem;
+    font-size: 1.5rem;
+    color: var(--primary-600);
+  }
+
+  .social-proof {
+    padding: 3rem 0;
+    background: #0b1220;
+    color: #e5e7eb;
+  }
+
+  .social-proof-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3rem;
+    align-items: center;
+  }
+
+  .proof-label {
+    font-size: 1.1rem;
+    margin-bottom: 1rem;
+    opacity: 0.8;
+  }
+
+  .proof-stats {
+    display: flex;
+    gap: 2rem;
+  }
+
+  .stat {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .stat-number {
+    font-size: 2rem;
+    font-weight: 800;
+    color: var(--primary-500);
+  }
+
+  .logo-strip {
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+  }
+
+  .logo-placeholder {
+    background: rgba(255,255,255,0.08);
+    padding: 0.75rem 1.25rem;
+    border-radius: var(--radius-sm);
+    text-align: center;
+    color: #cbd5e1;
+    border: 1px solid rgba(148,163,184,0.18);
+  }
+
+  .quick-case {
+    padding: 4rem 0;
+    background: #f3f4f6;
+  }
+
+  .case-content {
+    max-width: 800px;
+    margin: 0 auto;
+    text-align: center;
+  }
+
+  .case-content h2 {
+    font-size: 2rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .case-content p {
+    font-size: 1.1rem;
+    margin-bottom: 1.5rem;
+    line-height: 1.7;
+  }
+
+  .case-kpi {
+    font-size: 1.25rem;
+    color: var(--success-500);
+  }
+
+  .faq-section {
+    padding: 4rem 0;
+  }
+
+  .faq-section h2 {
+    text-align: center;
+    font-size: 2.5rem;
+    margin-bottom: 3rem;
+  }
+
+  .faq-grid {
+    display: grid;
+    gap: 2rem;
+    max-width: 900px;
+    margin: 0 auto;
+  }
+
+  .faq-item {
+    background: var(--color-surface);
+    padding: 2rem;
+    border-radius: var(--radius-lg);
+    border-left: 4px solid var(--primary-500);
+    box-shadow: var(--shadow-sm);
+  }
+
+  .faq-item h3 {
+    font-size: 1.25rem;
+    margin-bottom: 1rem;
+    color: #1f2937;
+  }
+
+  .final-cta {
+    padding: 4rem 0;
+    background: linear-gradient(135deg, var(--primary-600) 0%, var(--primary-800) 100%);
+    color: #fff;
+    text-align: center;
+  }
+
+  .cta-content h2 {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+  }
+
+  .cta-content p {
+    font-size: 1.25rem;
+    margin-bottom: 2rem;
+    opacity: 0.9;
+  }
+
+  .cta-buttons {
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+
+  .btn-secondary {
+    background: transparent;
+    color: #fff;
+    border: 2px solid #fff;
+    padding: 0.75rem 1.5rem;
+    border-radius: var(--radius-md);
+    text-decoration: none;
+    font-weight: 700;
+    transition: all 0.2s;
+  }
+
+  .btn-secondary:hover {
+    background: #fff;
+    color: var(--primary-600);
+  }
+
+  @media (max-width: 768px) {
+    .hero-content h1 {
+      font-size: 2rem;
+    }
+    
+    .hero-subtitle {
+      font-size: 1.1rem;
+    }
+    
+    .social-proof-content {
+      grid-template-columns: 1fr;
+      text-align: center;
+    }
+    
+    .proof-stats {
+      justify-content: center;
+    }
+    
+    .logo-strip {
+      flex-wrap: wrap;
+    }
+    
+    .cta-buttons {
+      flex-direction: column;
+      align-items: center;
+    }
+  }
+</style>

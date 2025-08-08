@@ -1,0 +1,89 @@
+---
+export interface Props {
+  title: string;
+  description?: string;
+}
+
+const { title, description = "KI-Automatisierung Agentur | n8n & No-Code für DACH" } = Astro.props;
+import '../styles/global.css';
+---
+
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="description" content={description} />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="generator" content={Astro.generator} />
+    <title>{title}</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  </head>
+  <body>
+    <header class="header">
+      <nav class="nav">
+        <div class="container">
+          <div class="nav-content">
+            <div class="nav-brand">
+              <a href="/">Kenzo Weiss</a>
+            </div>
+            <div class="nav-links">
+              <a href="/">Home</a>
+              <a href="/losungen">Lösungen</a>
+              <a href="/referenzen">Referenzen</a>
+              <a href="/uber-mich">Über mich</a>
+              <a href="/ressourcen">Ressourcen</a>
+              <a href="/kontakt">Kontakt</a>
+            </div>
+            <div class="nav-cta">
+              <a href="/kontakt" class="btn-primary">Termin buchen</a>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <slot />
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-brand">
+            <h3>Kenzo Weiss</h3>
+            <p>KI-Automatisierung für mehr Effizienz</p>
+          </div>
+          <div class="footer-links">
+            <div class="footer-column">
+              <h4>Lösungen</h4>
+              <a href="/losungen#leadgen">Leadgenerierung</a>
+              <a href="/losungen#hr">HR-Screening</a>
+              <a href="/losungen#kundenservice">Kundenservice</a>
+              <a href="/losungen#rechnungen">Rechnungen</a>
+              <a href="/losungen#content">Content</a>
+            </div>
+            <div class="footer-column">
+              <h4>Kontakt</h4>
+              <a href="/kontakt">Termin buchen</a>
+              <a href="/kontakt">Kontakt</a>
+              <a href="/ressourcen">Ressourcen</a>
+            </div>
+            <div class="footer-column">
+              <h4>Rechtliches</h4>
+              <a href="/impressum">Impressum</a>
+              <a href="/datenschutz">Datenschutz</a>
+            </div>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>&copy; 2024 Kenzo Weiss. Alle Rechte vorbehalten.</p>
+        </div>
+      </div>
+    </footer>
+
+    
+  </body>
+</html>

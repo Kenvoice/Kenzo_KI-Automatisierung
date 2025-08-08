@@ -1,0 +1,740 @@
+---
+import Layout from '../layouts/Layout.astro';
+---
+
+<Layout title="Kontakt & Erstgespräch">
+  <!-- Hero Section -->
+  <section class="contact-hero">
+    <div class="container">
+      <h1>Lassen Sie uns sprechen</h1>
+      <p class="hero-subtitle">Buchen Sie Ihr kostenloses Erstgespräch oder senden Sie uns eine Nachricht. Wir melden uns innerhalb von 24 Stunden bei Ihnen zurück.</p>
+    </div>
+  </section>
+
+  <!-- Contact Options -->
+  <section class="contact-options">
+    <div class="container">
+      <div class="options-grid">
+        <!-- Calendar Option -->
+        <div class="contact-option featured">
+          <div class="option-header">
+            <div class="option-icon">📅</div>
+            <h3>Kostenloses Erstgespräch buchen</h3>
+            <p>30 Minuten persönliche Beratung zur Analyse Ihres Automatisierungspotenzials</p>
+          </div>
+          
+          <div class="calendar-widget">
+            <div class="calendar-placeholder">
+              <div class="calendar-header">
+                <h4>Verfügbare Termine</h4>
+                <p>Wählen Sie einen passenden Termin:</p>
+              </div>
+              
+              <div class="calendar-grid">
+                <div class="calendar-day">
+                  <span class="day-name">Mo</span>
+                  <div class="time-slots">
+                    <button class="time-slot">09:00</button>
+                    <button class="time-slot">14:00</button>
+                    <button class="time-slot">16:30</button>
+                  </div>
+                </div>
+                <div class="calendar-day">
+                  <span class="day-name">Di</span>
+                  <div class="time-slots">
+                    <button class="time-slot">10:00</button>
+                    <button class="time-slot">15:00</button>
+                  </div>
+                </div>
+                <div class="calendar-day">
+                  <span class="day-name">Mi</span>
+                  <div class="time-slots">
+                    <button class="time-slot">09:30</button>
+                    <button class="time-slot">13:00</button>
+                    <button class="time-slot">17:00</button>
+                  </div>
+                </div>
+                <div class="calendar-day">
+                  <span class="day-name">Do</span>
+                  <div class="time-slots">
+                    <button class="time-slot">11:00</button>
+                    <button class="time-slot">14:30</button>
+                  </div>
+                </div>
+                <div class="calendar-day">
+                  <span class="day-name">Fr</span>
+                  <div class="time-slots">
+                    <button class="time-slot">10:30</button>
+                    <button class="time-slot">15:30</button>
+                  </div>
+                </div>
+              </div>
+              
+              <div class="calendar-footer">
+                <p class="integration-note">
+                  🔗 Integration mit Cal.com/Calendly<br>
+                  <small>Automatische Kalendersynchronisation und Reminder-E-Mails</small>
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="qualification-questions">
+            <h4>Kurze Qualifizierung (optional)</h4>
+            <form class="quali-form">
+              <div class="form-group">
+                <label>Welcher Bereich interessiert Sie am meisten?</label>
+                <select>
+                  <option value="">Bitte auswählen</option>
+                  <option value="leadgen">Leadgenerierung</option>
+                  <option value="hr">HR & Recruiting</option>
+                  <option value="customer-service">Kundenservice</option>
+                  <option value="invoicing">Rechnungsverarbeitung</option>
+                  <option value="content">Content & Marketing</option>
+                  <option value="other">Andere</option>
+                </select>
+              </div>
+              
+              <div class="form-group">
+                <label>Wie dringend ist Ihr Automatisierungsbedarf?</label>
+                <select>
+                  <option value="">Bitte auswählen</option>
+                  <option value="asap">So schnell wie möglich</option>
+                  <option value="1-2months">1-2 Monate</option>
+                  <option value="3-6months">3-6 Monate</option>
+                  <option value="planning">Nur Planung</option>
+                </select>
+              </div>
+            </form>
+          </div>
+        </div>
+
+        <!-- Contact Form Option -->
+        <div class="contact-option">
+          <div class="option-header">
+            <div class="option-icon">✉️</div>
+            <h3>Nachricht senden</h3>
+            <p>Beschreiben Sie Ihr Projekt und wir melden uns innerhalb von 24 Stunden</p>
+          </div>
+          
+          <form class="contact-form">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="firstName">Vorname *</label>
+                <input type="text" id="firstName" name="firstName" required>
+              </div>
+              <div class="form-group">
+                <label for="lastName">Nachname *</label>
+                <input type="text" id="lastName" name="lastName" required>
+              </div>
+            </div>
+            
+            <div class="form-group">
+              <label for="email">E-Mail *</label>
+              <input type="email" id="email" name="email" required>
+            </div>
+            
+            <div class="form-group">
+              <label for="company">Unternehmen</label>
+              <input type="text" id="company" name="company">
+            </div>
+            
+            <div class="form-group">
+              <label for="useCase">Use-Case</label>
+              <select id="useCase" name="useCase">
+                <option value="">Bitte auswählen</option>
+                <option value="leadgen">Leadgenerierung automatisieren</option>
+                <option value="hr">HR-Screening optimieren</option>
+                <option value="customer-service">Kundenservice automatisieren</option>
+                <option value="invoicing">Rechnungsverarbeitung digitalisieren</option>
+                <option value="content">Content-Erstellung systematisieren</option>
+                <option value="consultation">Allgemeine Beratung</option>
+                <option value="other">Anderes</option>
+              </select>
+            </div>
+            
+            <div class="form-group">
+              <label for="systems">Aktuelle Systeme (optional)</label>
+              <input type="text" id="systems" name="systems" placeholder="z.B. HubSpot, Salesforce, Microsoft 365...">
+              <small>Welche Tools nutzen Sie bereits?</small>
+            </div>
+            
+            <div class="form-group">
+              <label for="goals">Ziel/KPI</label>
+              <textarea id="goals" name="goals" rows="3" placeholder="Was möchten Sie erreichen? (z.B. Zeit sparen, Kosten reduzieren, Qualität verbessern...)"></textarea>
+            </div>
+            
+            <div class="form-group">
+              <label for="urgency">Dringlichkeit</label>
+              <select id="urgency" name="urgency">
+                <option value="">Bitte auswählen</option>
+                <option value="asap">So schnell wie möglich</option>
+                <option value="1-2months">1-2 Monate</option>
+                <option value="3-6months">3-6 Monate</option>
+                <option value="planning">Nur Informationssammlung</option>
+              </select>
+            </div>
+            
+            <div class="form-group">
+              <label for="message">Nachricht</label>
+              <textarea id="message" name="message" rows="5" placeholder="Beschreiben Sie Ihr Projekt oder Ihre Herausforderung..."></textarea>
+            </div>
+            
+            <div class="form-group checkbox-group">
+              <label class="checkbox-label">
+                <input type="checkbox" required>
+                <span class="checkmark"></span>
+                Ich stimme der <a href="/datenschutz" target="_blank">Datenschutzerklärung</a> zu *
+              </label>
+            </div>
+            
+            <div class="form-group checkbox-group">
+              <label class="checkbox-label">
+                <input type="checkbox">
+                <span class="checkmark"></span>
+                Ich möchte den Newsletter mit Automatisierungs-Tipps erhalten
+              </label>
+            </div>
+            
+            <button type="submit" class="btn-primary">Nachricht senden</button>
+            
+            <p class="form-notice">
+              <strong>Wir melden uns innerhalb von 24 Stunden.</strong><br>
+              Ihre Daten werden DSGVO-konform verarbeitet und nicht an Dritte weitergegeben.
+            </p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Alternative Contact Methods -->
+  <section class="alternative-contact">
+    <div class="container">
+      <h2>Weitere Kontaktmöglichkeiten</h2>
+      <div class="contact-methods">
+        <div class="contact-method">
+          <div class="method-icon">📧</div>
+          <h3>E-Mail</h3>
+          <p><a href="mailto:hallo@kenzoweiss.de">hallo@kenzoweiss.de</a></p>
+          <small>Antwort innerhalb von 24 Stunden</small>
+        </div>
+        
+        <div class="contact-method">
+          <div class="method-icon">💼</div>
+          <h3>LinkedIn</h3>
+          <p><a href="https://linkedin.com/in/kenzoweiss" target="_blank">linkedin.com/in/kenzoweiss</a></p>
+          <small>Professionelles Netzwerk</small>
+        </div>
+        
+        <div class="contact-method">
+          <div class="method-icon">💬</div>
+          <h3>XING</h3>
+          <p><a href="https://xing.com/profile/kenzo_weiss" target="_blank">xing.com/profile/kenzo_weiss</a></p>
+          <small>DACH-Region Networking</small>
+        </div>
+        
+        <div class="contact-method">
+          <div class="method-icon">📍</div>
+          <h3>Standort</h3>
+          <p>München, Deutschland</p>
+          <small>Projekte deutschlandweit & remote</small>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ Section -->
+  <section class="contact-faq">
+    <div class="container">
+      <h2>Häufige Fragen zum Erstgespräch</h2>
+      <div class="faq-grid">
+        <div class="faq-item">
+          <h3>Wie läuft das Erstgespräch ab?</h3>
+          <p>30 Minuten per Video-Call. Wir besprechen Ihre Herausforderungen, analysieren das Automatisierungspotenzial und erarbeiten erste Lösungsansätze – völlig unverbindlich.</p>
+        </div>
+        
+        <div class="faq-item">
+          <h3>Was kostet das Beratungsgespräch?</h3>
+          <p>Das Erstgespräch ist völlig kostenlos und unverbindlich. Sie erhalten wertvolle Einblicke in Ihre Automatisierungsmöglichkeiten, ohne dass Kosten entstehen.</p>
+        </div>
+        
+        <div class="faq-item">
+          <h3>Welche Informationen sollte ich vorbereiten?</h3>
+          <p>Eine grobe Beschreibung Ihrer aktuellen Prozesse und der Tools, die Sie nutzen. Je konkreter, desto zielgerichteter kann die Beratung sein.</p>
+        </div>
+        
+        <div class="faq-item">
+          <h3>Wie schnell kann mit der Umsetzung begonnen werden?</h3>
+          <p>Nach dem Erstgespräch erhalten Sie binnen 48 Stunden ein detailliertes Konzept. Bei Beauftragung kann meist innerhalb von 1-2 Wochen gestartet werden.</p>
+        </div>
+        
+        <div class="faq-item">
+          <h3>Arbeiten Sie auch remote?</h3>
+          <p>Ja, die meisten Projekte werden remote durchgeführt. Für Projekte in der DACH-Region sind auch Vor-Ort-Termine nach Absprache möglich.</p>
+        </div>
+        
+        <div class="faq-item">
+          <h3>Gibt es eine Mindestprojektgröße?</h3>
+          <p>Nein, wir arbeiten sowohl mit Startups als auch mit Konzernen. Wichtig ist das Potenzial für messbare Verbesserungen, nicht die Unternehmensgröße.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Trust Signals -->
+  <section class="trust-signals">
+    <div class="container">
+      <div class="trust-content">
+        <h2>Warum Sie uns vertrauen können</h2>
+        <div class="trust-grid">
+          <div class="trust-item">
+            <div class="trust-icon">🔒</div>
+            <h3>100% DSGVO-konform</h3>
+            <p>Alle Daten werden nach EU-Datenschutzstandards verarbeitet</p>
+          </div>
+          
+          <div class="trust-item">
+            <div class="trust-icon">⚡</div>
+            <h3>24h Antwortzeit</h3>
+            <p>Garantierte Rückmeldung innerhalb eines Werktages</p>
+          </div>
+          
+          <div class="trust-item">
+            <div class="trust-icon">🎯</div>
+            <h3>200+ erfolgreiche Projekte</h3>
+            <p>Bewährte Expertise in der Automatisierungsberatung</p>
+          </div>
+          
+          <div class="trust-item">
+            <div class="trust-icon">🤝</div>
+            <h3>Unverbindliches Erstgespräch</h3>
+            <p>Kostenlose Beratung ohne versteckte Kosten</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</Layout>
+
+<style>
+  .contact-hero {
+    padding: 3rem 0;
+    background: linear-gradient(135deg, #f8fafc 0%, #e2e8f0 100%);
+    text-align: center;
+  }
+
+  .contact-hero h1 {
+    font-size: clamp(2rem, 4vw, 3rem);
+    font-weight: 800;
+    margin-bottom: 1rem;
+    color: var(--color-text);
+  }
+
+  .hero-subtitle {
+    font-size: 1.15rem;
+    max-width: 700px;
+    margin: 0 auto;
+    color: var(--color-muted);
+    line-height: 1.7;
+  }
+
+  .contact-options {
+    padding: 4rem 0;
+  }
+
+  .options-grid {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    gap: 3rem;
+    align-items: start;
+  }
+
+  .contact-option {
+    background: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg);
+    padding: 2.5rem;
+    box-shadow: var(--shadow-sm);
+  }
+
+  .contact-option.featured {
+    border: 2px solid var(--primary-200);
+    box-shadow: var(--shadow-lg);
+    position: relative;
+  }
+
+  .contact-option.featured::before {
+    content: "⭐ EMPFOHLEN";
+    position: absolute;
+    top: -10px;
+    left: 2rem;
+    background: var(--primary-600);
+    color: white;
+    padding: 0.25rem 0.75rem;
+    border-radius: var(--radius-sm);
+    font-size: 0.75rem;
+    font-weight: 700;
+  }
+
+  .option-header {
+    margin-bottom: 2rem;
+    text-align: center;
+  }
+
+  .option-icon {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+  }
+
+  .option-header h3 {
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+    color: var(--color-text);
+  }
+
+  .option-header p {
+    font-size: 1.125rem;
+    line-height: 1.7;
+  }
+
+  .calendar-widget {
+    margin-bottom: 2rem;
+  }
+
+  .calendar-placeholder {
+    background: #f8fafc;
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+    padding: 1.5rem;
+  }
+
+  .calendar-header {
+    text-align: center;
+    margin-bottom: 1.5rem;
+  }
+
+  .calendar-header h4 {
+    font-size: 1.25rem;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+    color: var(--color-text);
+  }
+
+  .calendar-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .calendar-day {
+    text-align: center;
+  }
+
+  .day-name {
+    display: block;
+    font-weight: 600;
+    color: var(--color-text);
+    margin-bottom: 0.5rem;
+    font-size: 0.875rem;
+  }
+
+  .time-slots {
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+  }
+
+  .time-slot {
+    background: white;
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-sm);
+    padding: 0.5rem 0.25rem;
+    font-size: 0.75rem;
+    cursor: pointer;
+    transition: all 0.2s ease;
+  }
+
+  .time-slot:hover {
+    background: var(--primary-50);
+    border-color: var(--primary-300);
+  }
+
+  .calendar-footer {
+    text-align: center;
+    padding-top: 1rem;
+    border-top: 1px solid var(--color-border);
+  }
+
+  .integration-note {
+    font-size: 0.875rem;
+    color: var(--color-muted);
+  }
+
+  .qualification-questions {
+    background: #f8fafc;
+    padding: 1.5rem;
+    border-radius: var(--radius-md);
+    border: 1px solid var(--color-border);
+  }
+
+  .qualification-questions h4 {
+    font-size: 1.125rem;
+    font-weight: 600;
+    margin-bottom: 1rem;
+    color: var(--color-text);
+  }
+
+  .quali-form {
+    display: grid;
+    gap: 1rem;
+  }
+
+  .contact-form {
+    display: grid;
+    gap: 1.5rem;
+  }
+
+  .form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+  }
+
+  .form-group {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .form-group label {
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+    color: var(--color-text);
+    font-size: 0.875rem;
+  }
+
+  .form-group input,
+  .form-group select,
+  .form-group textarea {
+    padding: 0.75rem 1rem;
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-sm);
+    font-size: 1rem;
+    transition: border-color 0.2s ease;
+    font-family: inherit;
+  }
+
+  .form-group input:focus,
+  .form-group select:focus,
+  .form-group textarea:focus {
+    outline: none;
+    border-color: var(--primary-500);
+  }
+
+  .form-group small {
+    font-size: 0.75rem;
+    color: var(--color-muted);
+    margin-top: 0.25rem;
+  }
+
+  .checkbox-group {
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 0.75rem;
+  }
+
+  .checkbox-label {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.5rem;
+    cursor: pointer;
+    font-size: 0.875rem;
+    line-height: 1.5;
+  }
+
+  .checkbox-label input[type="checkbox"] {
+    margin: 0;
+    width: auto;
+    height: auto;
+  }
+
+  .form-notice {
+    text-align: center;
+    font-size: 0.875rem;
+    color: var(--color-muted);
+    margin-top: 1rem;
+    padding: 1rem;
+    background: #f8fafc;
+    border-radius: var(--radius-sm);
+  }
+
+  .alternative-contact {
+    padding: 4rem 0;
+    background: #f8fafc;
+  }
+
+  .alternative-contact h2 {
+    font-size: clamp(1.75rem, 3vw, 2.5rem);
+    font-weight: 700;
+    margin-bottom: 3rem;
+    text-align: center;
+    color: var(--color-text);
+  }
+
+  .contact-methods {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+  }
+
+  .contact-method {
+    background: var(--color-surface);
+    padding: 2rem;
+    border-radius: var(--radius-lg);
+    border: 1px solid var(--color-border);
+    box-shadow: var(--shadow-sm);
+    text-align: center;
+  }
+
+  .method-icon {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+  }
+
+  .contact-method h3 {
+    font-size: 1.25rem;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+    color: var(--color-text);
+  }
+
+  .contact-method p {
+    margin-bottom: 0.5rem;
+  }
+
+  .contact-method a {
+    color: var(--primary-600);
+    text-decoration: none;
+    font-weight: 500;
+  }
+
+  .contact-method a:hover {
+    color: var(--primary-700);
+    text-decoration: underline;
+  }
+
+  .contact-method small {
+    color: var(--color-muted);
+    font-size: 0.875rem;
+  }
+
+  .contact-faq {
+    padding: 4rem 0;
+  }
+
+  .contact-faq h2 {
+    font-size: clamp(1.75rem, 3vw, 2.5rem);
+    font-weight: 700;
+    margin-bottom: 3rem;
+    text-align: center;
+    color: var(--color-text);
+  }
+
+  .faq-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    gap: 2rem;
+  }
+
+  .faq-item {
+    background: var(--color-surface);
+    padding: 2rem;
+    border-radius: var(--radius-lg);
+    border-left: 4px solid var(--primary-500);
+    box-shadow: var(--shadow-sm);
+  }
+
+  .faq-item h3 {
+    font-size: 1.125rem;
+    font-weight: 600;
+    margin-bottom: 1rem;
+    color: var(--color-text);
+  }
+
+  .trust-signals {
+    padding: 4rem 0;
+    background: var(--color-surface);
+  }
+
+  .trust-content h2 {
+    font-size: clamp(1.75rem, 3vw, 2.5rem);
+    font-weight: 700;
+    margin-bottom: 3rem;
+    text-align: center;
+    color: var(--color-text);
+  }
+
+  .trust-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+  }
+
+  .trust-item {
+    text-align: center;
+    padding: 2rem;
+    background: #f8fafc;
+    border-radius: var(--radius-lg);
+    border: 1px solid var(--color-border);
+  }
+
+  .trust-icon {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+  }
+
+  .trust-item h3 {
+    font-size: 1.125rem;
+    font-weight: 600;
+    margin-bottom: 0.75rem;
+    color: var(--color-text);
+  }
+
+  @media (max-width: 768px) {
+    .options-grid {
+      grid-template-columns: 1fr;
+    }
+    
+    .form-row {
+      grid-template-columns: 1fr;
+    }
+    
+    .calendar-grid {
+      grid-template-columns: repeat(3, 1fr);
+    }
+    
+    .contact-methods {
+      grid-template-columns: 1fr;
+    }
+    
+    .faq-grid {
+      grid-template-columns: 1fr;
+    }
+    
+    .trust-grid {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+
+  @media (max-width: 480px) {
+    .calendar-grid {
+      grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .trust-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>
